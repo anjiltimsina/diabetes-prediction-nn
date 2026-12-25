@@ -2,7 +2,7 @@
 
 A small TensorFlow/Keras neural network that predicts whether a patient has diabetes from eight health measurements.
 
-> This is a learning project. It is not medical advice and must not be used to diagnose anyone.
+
 
 ## Result
 
